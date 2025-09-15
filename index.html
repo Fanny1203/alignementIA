@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aligner l'IA ?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="level-info">
+            <h1 id="level-title"></h1>
+            <p id="level-objective"></p>
+        </div>
+
+        <div id="feedback-container" class="hidden">
+            <div id="stage1" class="feedback-stage">
+                <p id="score-display"></p>
+                <div id="initial-feedback"></div>
+                <button id="next-consequences" class="stage-button">Suivant</button>
+            </div>
+            <div id="stage2" class="feedback-stage hidden">
+                <p id="consequence-text"></p>
+                <button id="next-pedagogical" class="stage-button">Suivant</button>
+            </div>
+            <div id="stage3" class="feedback-stage hidden">
+                <div id="pedagogical-text"></div>
+                <button id="next-level" class="stage-button">Niveau suivant</button>
+            </div>
+        </div>
+        
+        <div id="game-content">
+            <div id="scene-display">
+                <img id="scene-image" src="" alt="Scene">
+            </div>
+            
+            <div id="options-container">
+                <button class="option-btn" id="option1"></button>
+                <button class="option-btn" id="option2"></button>
+                <button class="option-btn" id="option3"></button>
+            </div>
+        </div>
+        
+       
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
